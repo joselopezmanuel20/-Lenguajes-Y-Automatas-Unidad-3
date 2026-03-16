@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+    <type>grammar</type>
+    <grammar>
+        <production>
+            <left>S</left>
+            <right>aA</right>
+        </production>
+
+        <production>
+            <left>A</left>
+            <right>aA</right>
+        </production>
+
+        <production>
+            <left>A</left>
+            <right>b</right>
+        </production>
+    </grammar>
+</structure>
